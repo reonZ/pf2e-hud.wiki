@@ -34,6 +34,6 @@ Invert scales the combatant's image based on the token texture scaling. This wil
 
 # Keybinds
 
-## Toggle Combat Tracker (Ctrl)
+## Toggle Combat Tracker 👤 (Ctrl)
 
 Toggle the combat tracker menu to show additional options.

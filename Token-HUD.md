@@ -6,7 +6,7 @@ When left clicking on an owned token, the token HUD will show up, it is filled w
 
 The different fields/icons in the HUD can be interacted with to update the actor data, use actions or roll checks. THey all have tooltips labeling their use.
 
-For more details about the [Sidebars](https://github.com/reonZ/pf2e-hud/wiki/Sidebars)
+For more details about the [Sidebars](https://github.com/reonZ/pf2e-hud/wiki/Sidebars).
 
 NOTE: if the clicked token actor is the same as the persistent actor or if its actor sheet is opened, the HUD will not show up for it.
 
@@ -14,7 +14,9 @@ NOTE: if the clicked token actor is the same as the persistent actor or if its a
 
 If an actor has multiple speeds, clicking on the speed icon will cycle to the next available speed and remember your choice.
 
-## Enabled 🔃 👤 ✅
+# Settings
+
+## Enabled 👤 🔃 ✅
 
 Enables this HUD element on your client.
 
@@ -56,13 +58,13 @@ NOTE: Firefox has a weird quirk of forcing horizontal scrolling when using this 
 
 When enabled, clicking anywhere on the board will close thr HUD entirely. When disabled, it will take you out of any input field or close the sidebar first.
 
-## Close on Spell Cast 👤 (Disabled)
-
-Should the HUD/sidebar be closed when casting a spell.
-
 ## Close on Send to Chat 👤 (Disabled)
 
 Should the HUD/sidebar be closed when sending an item to chat.
+
+## Close on Spell Cast 👤 (Disabled)
+
+Should the HUD/sidebar be closed when casting a spell.
 
 ## Close on Skill Roll 👤 (Disabled)
 
