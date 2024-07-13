@@ -2,13 +2,13 @@
 
 When left clicking on an owned token, the token HUD will show up, it is filled with the most important information about the token actor. Different actor types will have slightly different layouts.
 
+NOTE: if the clicked token actor is the same as the persistent actor or if its actor sheet is opened, the HUD will not show up for it.
+
 ![](./images/token-hud/legend.webp)
 
-The different fields/icons in the HUD can be interacted with to update the actor data, use actions or roll checks. THey all have tooltips labeling their use.
+The different fields/icons in the HUD can be interacted with to update the actor data, use actions or roll checks. They all have tooltips labeling their use.
 
 For more details about the [Sidebars](https://github.com/reonZ/pf2e-hud/wiki/Sidebars).
-
-NOTE: if the clicked token actor is the same as the persistent actor or if its actor sheet is opened, the HUD will not show up for it.
 
 ![](./images/token-hud/speed.webp)
 
