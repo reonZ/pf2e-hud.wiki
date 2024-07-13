@@ -1,5 +1,3 @@
-# Combat Tracker
-
 ![](./images/combat-tracker/tracker.webp)
 
 The combat tracker will automatically show up in the bottom right corner of the screen whenever an encounter is active. And be removed when no active encounter exist. You can find all the options available in the regular tracker with the addition of the health/stamina. The GM can drag & drop a combatant to change its position in the initiative.
