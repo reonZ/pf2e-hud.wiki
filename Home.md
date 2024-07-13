@@ -5,4 +5,4 @@ or [Stripe](https://buy.stripe.com/cN23dy0hd0gW5nq3cc) directly
 
 This module adds a suit of HUD elements for the Pathfinder 2e system on foundry VTT.
 
-![](./images/all.webp)
+![](./images/home.webp)
