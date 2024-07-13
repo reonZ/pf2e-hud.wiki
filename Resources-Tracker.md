@@ -1,8 +1,8 @@
 ![](./images/resources-tracker/tracker.webp)
 
-A little widget to keep track of arbitrary resources. GM resources are saved in the world and can be shared with the players while player resources are saved in the user data. Shared resources are always showing at the top of the list and are separated from personaly resources.
+A little widget to keep track of arbitrary resources. GM resources are saved in the world and can be shared with the players while player resources are saved in the user data. Shared resources are always showing at the top of the list and are separated from personal resources.
 
-You can move the tracker aruond by dragging the big icon, click on the `+` button to add a new resource to the tracker.
+You can move the tracker around by dragging the big icon, click on the `+` button to add a new resource to the tracker.
 
 ![](./images/resources-tracker/menu.webp)
 
