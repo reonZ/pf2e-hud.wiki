@@ -4,7 +4,7 @@ When the actor is unset (automatically or manually) it will try to revert to the
 
 i.e. `Auto-Set Actor` set to `On Token Selection` and not manually setting the persistent actor as a player will always show the players' assigned actor (main character) until one of the companions is selected, at that time, the companion will be set as the persistent actor until unselected.
 
-![](./images/persistent-hud/hud.webp)
+![](./images/persistent-hud/highlighted.webp)
 
 Refer to [Token HUD](https://github.com/reonZ/pf2e-hud/wiki/Token-HUD) for the highlighted sections on the image above.
 
@@ -18,7 +18,7 @@ The persistent HUD allows you to create convenient custom shortcuts to access ac
 
 Strikes and elemental blasts occupy an entire slot. You can toggle between variants. You can toggle between attack and damage buttons. You can also open the attack popup from the system by clicking on the vertical ellipsis.
 
-![](./images/persistent-hud/shortcuts-menus.webp)
+![](./images/persistent-hud/extra-menus.webp)
 
 # Settings
 
