@@ -10,15 +10,29 @@ Refer to [Token HUD](https://github.com/reonZ/pf2e-hud/wiki/Token-HUD) for the h
 
 ![](./images/persistent-hud/menus.webp)
 
+![](./images/persistent-hud/extra-menus.webp)
+
+# Shortcuts
+
 ![](./images/persistent-hud/shortcuts.webp)
 
 The persistent HUD allows you to create convenient custom shortcuts to access actor functionalities swiftly. You can drag & drop roll-option toggles, elemental blasts, strikes, actions, stances, consumables and spells from the sidebars directly onto a slot to automatically create a shortcut, what the shortcut does depends on the type dropped.
+
+## Strikes & Blasts
 
 ![](./images/persistent-hud/strikes-and-blasts.webp)
 
 Strikes and elemental blasts occupy an entire slot. You can toggle between variants. You can toggle between attack and damage buttons. You can also open the attack popup from the system by clicking on the vertical ellipsis.
 
-![](./images/persistent-hud/extra-menus.webp)
+## Consumables
+
+![](./images/persistent-hud/consumables.webp)
+
+Consumable shortcuts will normally dissapear whenever the consumable is no longer in the actor's inventory, you can however create a favorite consumable shortcut (indicated by the star top left corner of the shortcut).
+
+Favorite consumable shortcuts remain in the shortcut slots even if the item no longer exists. Whenever a new consumable matching the shortcut is added back to the actor's inventory, it will be tracked in that shortcut. This is particularly useful for actors that create temporary consumables each day such as Alchemists.
+
+To create a favorite consumable shortcut, simply hold `ctrl` when creating the shortcut.
 
 # Settings
 
