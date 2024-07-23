@@ -24,7 +24,7 @@ Default: `Dead, At Death's Door, Not Feeling Good, Seen Better Days, Barely Hurt
 
 Enables this HUD element on your client.
 
-## Extended Tooltip 👤 (Owned Only)
+## Extended Tooltip 👤 (Never)
 
 If/when the extended version of the tooltip should be used.
 
@@ -50,6 +50,6 @@ Will display the distance between the hovered token and one that is inferred aut
 
 Draw a line of this thickness between the hovered token and the 'distance' target.
 
-## Dead Actor 👤 (Small Version Only)
+## Dead Actor 👤 (No Tooltip)
 
 What type of tooltip should be displayed when hovering over a dead actor.

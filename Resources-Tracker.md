@@ -20,7 +20,7 @@ A new control button has been added to toggle on/off the resources tracker.
 
 ## Enabled 🌎 🔃 ✅
 
-Enables this HUD element on your client.
+Enables this HUD element in your world.
 
 ## Font Size 👤 (14)
 
