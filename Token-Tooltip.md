@@ -48,7 +48,7 @@ Will display the distance between the hovered token and one that is inferred aut
 
 ## Draw Distance 👤 (4)
 
-Draw a line of this thickness between the hovered token and the 'distance' target.
+Draw a line of this thickness between the hovered token and the `distance` target.
 
 ## Dead Actor 👤 (No Tooltip)
 

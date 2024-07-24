@@ -42,7 +42,15 @@ Enables this HUD element on your client.
 
 ## Auto-Set Actor 👤 🔃 (Disabled)
 
-Whenever no persistent actor has been set, the currently selected token actor or the current combatant actor will automatically be set as persistent. Will completely disable the 'Token HUD' feature if set to 'On Token Selection'.
+Whenever no persistent actor has been set, the currently selected token actor or the current combatant actor will automatically be set as persistent.
+
+NOTE: Will completely disable the `Token HUD` feature if set to `On Token Selection`.
+
+## Keep Last Persistent 👤 ✅
+
+When using `Auto-Set Actor`, should the last valid actor be kept as persistent instead of being unset.
+
+NOTE: It will still revert to your assigned actor if you have one and `On Token Selection` is chosen.
 
 ## Font Size 👤 (14)
 
