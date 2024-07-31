@@ -10,6 +10,12 @@ The distance is accompanied by a small icon indicating which other token is curr
 
 # Settings
 
+## Party as Observed 🌎
+
+Consider actors in the `Party` alliance to be observed by players for the sake of extending the tooltip.
+
+NOTE: Not to be confused with the `Party` actor.
+
 ## Health Status 🌎
 
 Comma separated strings representing the different divisions of a creature's health state from worst to best. Leave empty to disable. The first and last entries are used respectively for `0%` and `100%` while the other entries in between represent a section of the health.
