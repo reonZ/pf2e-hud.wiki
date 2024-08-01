@@ -14,7 +14,7 @@ For more details about the [Sidebars](https://github.com/reonZ/pf2e-hud/wiki/Sid
 
 If an actor has multiple speeds, clicking on the speed icon will cycle to the next available speed and remember your choice.
 
-# IMPORTANT
+# Important
 
 if the `On Token Selection` option for the `Persistent HUD` `Auto-Set Actor` setting is chosen, this HUD is automatically disabled.
 
