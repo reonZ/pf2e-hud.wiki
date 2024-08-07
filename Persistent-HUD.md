@@ -24,6 +24,8 @@ The persistent HUD allows you to create convenient custom shortcuts to access ac
 
 Strikes and elemental blasts occupy an entire slot. You can toggle between variants. You can toggle between attack and damage buttons. You can also open the attack popup from the system by clicking on the vertical ellipsis.
 
+To have the shortcut display the variant of a strike/blast (e.g. thrown attack of a dagger) by default, simply hold `Ctrl` while creating the shortcut.
+
 ## Consumables
 
 ![](./images/persistent-hud/consumables.webp)
@@ -32,11 +34,19 @@ Consumable shortcuts will normally dissapear whenever the consumable is no longe
 
 Favorite consumable shortcuts remain in the shortcut slots even if the item no longer exists. Whenever a new consumable matching the shortcut is added back to the actor's inventory, it will be tracked in that shortcut. This is particularly useful for actors that create temporary consumables each day such as Alchemists.
 
-To create a favorite consumable shortcut, simply hold `ctrl` when creating the shortcut.
+To create a favorite consumable shortcut, simply hold `Ctrl` when creating the shortcut.
+
+# Portrait Customization
+
+![](./images/persistent-hud/portrait-editor.webp)
+
+If you click on the HUD portrait, a menu window will open allowing you to customize the displayed image for this actor, you can change the used image and zoom/move it around to get a more satisfying result to show.
+
+NOTE: this is a global change for the actor, all users who have access to it (owners) will share the same customization.
 
 # Settings
 
-## Enabled 👤 ✅
+## Enabled 👤 🔃 ✅
 
 Enables this HUD element on your client.
 
@@ -86,19 +96,19 @@ NOTE: The module was designed to have 4 slots.
 
 If you haven't made any manual changes to a character owned actor, its owner shortcuts will be used.
 
-## Auto-Fill NPCs (GM-Only) 👤 ✅
+## Auto-Fill NPCs 👤 ✅
 
 If you haven't made any manual changes, the shortcut slots will automatically be filled.
 
-## Auto-fill Actions (GM-Only) 👤 ✅
+## Auto-fill Actions 👤 ✅
 
 Should NPC actions that cost 1 to 3 actions be added after the attacks.
 
-## Auto-fill Reactions (GM-Only) 👤 ✅
+## Auto-fill Reactions 👤 ✅
 
 Should NPC reactions be added after the attacks.
 
-## Auto-Fill Preference (GM-Only) 👤 (Actions -> Spells -> Consumables)
+## Auto-Fill Preference 👤 (Actions -> Spells -> Consumables)
 
 The priority order for the remaining slots.
 
@@ -125,6 +135,10 @@ Should the sidebar be closed when casting a spell.
 ## Close Sidebar on Skill Roll 👤 (Disabled)
 
 Should the sidebar be closed when rolling a skill.
+
+## Alliance Button 👤
+
+Show the alliance/disposition button on the HUD.
 
 ## Hold Shift for Effects 👤 ✅
 

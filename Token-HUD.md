@@ -73,3 +73,7 @@ Should the HUD/sidebar be closed when casting a spell.
 ## Close on Skill Roll 👤 (Disabled)
 
 Should the HUD/sidebar be closed when rolling a skill.
+
+## Alliance Button 👤
+
+Show the alliance/disposition button on the HUD.

@@ -24,3 +24,9 @@ The module popup will be centered on the position of the cursor when it is first
 ## Hide Untrained 👤
 
 Should skill actions be hidden from the sidebar if the character isn't proficient with them.
+
+# API
+
+You can access the modules' API directly through the global context `game.hud`.
+
+You will find all the HUD instances and the home made actions such as `rollRecallKnowledge` and `useResolve`.
