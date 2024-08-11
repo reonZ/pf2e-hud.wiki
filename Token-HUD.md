@@ -62,7 +62,7 @@ NOTE: Firefox has a weird quirk of forcing horizontal scrolling when using this 
 
 When enabled, clicking anywhere on the board will close thr HUD entirely. When disabled, it will take you out of any input field or close the sidebar first.
 
-## Close on Send to Chat 👤 (Disabled)
+## Close on Send-to-Chat 👤 (Disabled)
 
 Should the HUD/sidebar be closed when sending an item to chat.
 

@@ -124,7 +124,7 @@ Should spell and action shortcuts require confirmation before being used.
 
 What clicking on a consumable shortcut should do.
 
-## Close Sidebar on Send to Chat 👤 (Disabled)
+## Close Sidebar on Send-to-Chat 👤 (Disabled)
 
 Should the sidebar be closed when sending an item to chat.
 

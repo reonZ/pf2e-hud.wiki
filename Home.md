@@ -21,6 +21,10 @@ If no speed was manually selected, the highest one will always be shown by defau
 
 The module popup will be centered on the position of the cursor when it is first rendered (instead of showing up in the center of the viewport).
 
+## Close Popup on Send-to-Chat
+
+Should the popup be closed when sending an item to chat from the header button.
+
 ## Hide Untrained 👤
 
 Should skill actions be hidden from the sidebar if the character isn't proficient with them.
