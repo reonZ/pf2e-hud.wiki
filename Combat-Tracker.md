@@ -12,6 +12,10 @@ When holding the `Toggle Combat Tracker` keybind (`Ctrl` by default), the tracke
 
 Mousing over the combat budget icon will give a complete summary of the budget/threat/award for the encounter.
 
+# Delay Turn
+
+The GM can click on the initiative die icon of a combatant to intitiate a `delay`, clicking again on the hourglass icon will change the initiative of the combatant to be right after the current one.
+
 # Settings
 
 ## Only When Started 🌎
