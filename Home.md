@@ -9,6 +9,12 @@ This module adds a suit of HUD elements for the Pathfinder 2e system on foundry 
 
 # Settings
 
+## Party Alliance as Observed 🌎
+
+Consider actors in the `Party` alliance to be observed by players for the sake of extending the tooltip or showing health details in the combat tracker.
+
+NOTE: Not to be confused with the `Party` actor.
+
 ## Use Modifiers 👤
 
 Display modifiers instead of the difficulty value in the different HUD elements.
