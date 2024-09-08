@@ -66,24 +66,6 @@ The HUD element dynamically scales with the font size.
 
 NOTE: The module was designed to use a font size of 14.
 
-## Sidebars Font Size 👤 (14)
-
-Sidebars opened by this HUD scale with the font size.
-
-NOTE: The module was designed to use a font size of 14.
-
-## Sidebars Max Height 👤 (100)
-
-Sets the sidebars max height as a percentage of the allotted height space.
-
-NOTE: The allotted space is the space between the top of the viewport and the top of the persistent HUD.
-
-## Multi Columns Sidebars 👤 (5)
-
-When a sidebar's height is bigger than its max-height, it will be split into up to x columns.
-
-NOTE: Firefox has a weird quirk of forcing horizontal scrolling when using this feature.
-
 ## Shortcut Slots 👤 (4)
 
 The number of shortcut slots available.
