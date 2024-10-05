@@ -10,7 +10,7 @@ The distance is accompanied by a small icon indicating which other token is curr
 
 # Settings
 
-## Health Status 🌎
+## Health Status Entries 🌎
 
 Comma separated strings representing the different divisions of a creature's health state from worst to best. Leave empty to disable. The first and last entries are used respectively for `0%` and `100%` while the other entries in between represent a section of the health.
 
@@ -27,6 +27,10 @@ Enables this HUD element on your client.
 ## Extended Tooltip 👤 (Never)
 
 If/when the extended version of the tooltip should be used.
+
+## Display Health Status 👤 (Small Version Only)
+
+When should the creatures' health state be displayed on the tooltip if enabled in you world.
 
 ## Tooltip Delay 👤 (250)
 
