@@ -2,7 +2,8 @@
 
 When left clicking on an owned token, the token HUD will show up, it is filled with the most important information about the token actor. Different actor types will have slightly different layouts.
 
-NOTE: if the clicked token actor is the same as the persistent actor or if its actor sheet is opened, the HUD will not show up for it.
+> [!NOTE]
+> if the clicked token actor is the same as the persistent actor or if its actor sheet is opened, the HUD will not show up for it.
 
 ![](./images/token-hud/legend.webp)
 
@@ -32,13 +33,15 @@ Select the mode of display of the token HUD between the exploded or grouped layo
 
 Should the HUD have its dimensions scaled with the token it is attached to instead of having fixed dimensions.
 
-NOTE: Sidebars opened from this HUD won't scale with the token.
+> [!NOTE]
+> Sidebars opened from this HUD won't scale with the token.
 
 ## Font Size 👤 (14)
 
 The HUD element dynamically scales with the font size.
 
-NOTE: The module was designed to use a font size of 14.
+> [!NOTE]
+> The module was designed to use a font size of 14.
 
 ## Full Close on Click 👤
 

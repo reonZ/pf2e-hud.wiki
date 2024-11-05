@@ -35,7 +35,8 @@ You can also setup a set to be used automatically (the first set isn't automatab
 
 The number of shortcut slots available.
 
-NOTE: The module was designed to have 4 slots.
+> [!NOTE]
+> The module was designed to have 4 slots.
 
 ## Use Owner Shortcuts (GM-Only) 👤 ✅
 

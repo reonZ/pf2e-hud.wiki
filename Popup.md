@@ -8,7 +8,8 @@ The module popup will be centered on the cursor when it is first rendered (inste
 
 The popup dynamically scales with the font size.
 
-NOTE: The module was designed to use a font size of 14.
+> [!NOTE]
+> The module was designed to use a font size of 14.
 
 ## Close on Send-to-Chat
 

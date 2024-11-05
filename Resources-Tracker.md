@@ -26,4 +26,5 @@ Enables this HUD element in your world.
 
 The HUD element dynamically scales with the font size.
 
-NOTE: The module was designed to use a font size of 14.
+> [!NOTE]
+> The module was designed to use a font size of 14.

@@ -12,7 +12,8 @@ When holding the `Toggle Combat Tracker` keybind (`Ctrl` by default), the tracke
 
 Mousing over the combat budget icon will give a complete summary of the budget/threat/award for the encounter.
 
-NOTE: You can `[Right Click]` on the big initiative die to open the variants window and select which statistic to use when rolling.
+> [!NOTE]
+> You can `[Right Click]` on the big initiative die to open the variants window and select which statistic to use when rolling.
 
 # Delay Turn
 
@@ -32,7 +33,8 @@ Enables this HUD element on your client.
 
 The HUD element dynamically scales with the font size.
 
-NOTE: The module was designed to use a font size of 14.
+> [!NOTE]
+> The module was designed to use a font size of 14.
 
 ## Texture Scaling 👤 ✅
 

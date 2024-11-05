@@ -16,7 +16,8 @@ Comma separated strings representing the different divisions of a creature's hea
 
 The health status will also be colorized depending on the current percentage, it is independent from the status entries themselves in that it is directly based on the current/max ratio and not on which entry is currently selected.
 
-NOTE: Stamina max/current is added to the health max/current to calculate the health status while temporary HP aren't used at all.
+> [!NOTE]
+> Stamina max/current is added to the health max/current to calculate the health status while temporary HP aren't used at all.
 
 Default: `Dead, At Death's Door, Not Feeling Good, Seen Better Days, Barely Hurt, Perfectly Fine`
 
@@ -44,7 +45,8 @@ Select a preferred side for the tooltip to be displayed, if not possible, the mo
 
 The HUD element dynamically scales with the font size.
 
-NOTE: The module was designed to use a font size of 14.
+> [!NOTE]
+> The module was designed to use a font size of 14.
 
 ## Display Distance 👤 (In Feet)
 

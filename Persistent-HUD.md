@@ -18,9 +18,11 @@ Refer to [Token HUD](https://github.com/reonZ/pf2e-hud/wiki/Token-HUD) for the h
 
 If you click on the HUD portrait, a menu window will open allowing you to customize the displayed image for this actor, you can change the used image and zoom/move it around to get a more satisfying result to show.
 
-NOTE: you can drop foundry items (i.e. condition, effect, equipment) on the portrait avatar to behave the same way it would on a token or actor sheet.
+> [!NOTE]
+> you can drop foundry items (i.e. condition, effect, equipment) on the portrait avatar to behave the same way it would on a token or actor sheet.
 
-NOTE: this is a global change for the actor, all users who have access to it (owners) will share the same customization.
+> [!NOTE]
+> this is a global change for the actor, all users who have access to it (owners) will share the same customization.
 
 # Settings
 
@@ -36,13 +38,15 @@ Whenever no persistent actor has been set, the currently selected token actor or
 
 When using `Auto-Set Actor`, should the last valid actor be kept as persistent instead of being unset.
 
-NOTE: It will still revert to your assigned actor if you have one and `On Token Selection` is chosen.
+> [!NOTE]
+> It will still revert to your assigned actor if you have one and `On Token Selection` is chosen.
 
 ## Font Size 👤 (14)
 
 The HUD element dynamically scales with the font size.
 
-NOTE: The module was designed to use a font size of 14.
+> [!NOTE]
+> The module was designed to use a font size of 14.
 
 ## Disable Flash 👤
 
