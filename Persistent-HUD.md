@@ -26,7 +26,7 @@ If you click on the HUD portrait, a menu window will open allowing you to custom
 
 # Settings
 
-## Enabled 👤 🔃 ✅
+## Enabled 👤 ✅
 
 Enables this HUD element on your client.
 
