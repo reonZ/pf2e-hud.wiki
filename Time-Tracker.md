@@ -17,9 +17,3 @@ Enables this HUD element on your client.
 ## Short Date & Time 👤
 
 When enabled, a single line with a shortened version of the date & time will be displayed.
-
-# Settings
-
-## Enabled 👤 ✅
-
-Enables this HUD element on your client.

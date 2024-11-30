@@ -10,3 +10,9 @@ This HUD adds an extra panel just above the chat input field to roll arbitrary d
     -   If anything else is found in the chat:
         -   If it ends with a `[[/r 1dx]]` syntax, its dice will be updated with the clicked one
         -   If no `[[/r 1dx]]` is found at the end of the message, a new one will be generated
+
+# Settings
+
+## Enabled 👤 ✅
+
+Enables this HUD element on your client.
