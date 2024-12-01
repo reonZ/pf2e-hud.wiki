@@ -30,7 +30,7 @@ If you click on the HUD portrait, a menu window will open allowing you to custom
 
 Enables this HUD element on your client.
 
-## Auto-Set Actor 👤 🔃 (Disabled)
+## Auto-Set Actor 👤 (Disabled)
 
 Whenever no persistent actor has been set, the currently selected token actor or the current combatant actor will automatically be set as persistent.
 
