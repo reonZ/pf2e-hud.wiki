@@ -10,17 +10,6 @@ The distance is accompanied by a small icon indicating which other token is curr
 
 # Settings
 
-## Health Status Entries 🌎
-
-Comma separated strings representing the different divisions of a creature's health state from worst to best. Leave empty to disable. The first and last entries are used respectively for `0%` and `100%` while the other entries in between represent a section of the health.
-
-The health status will also be colorized depending on the current percentage, it is independent from the status entries themselves in that it is directly based on the current/max ratio and not on which entry is currently selected.
-
-> [!NOTE]
-> Stamina max/current is added to the health max/current to calculate the health status while temporary HP aren't used at all.
-
-Default: `Dead, At Death's Door, Not Feeling Good, Seen Better Days, Barely Hurt, Perfectly Fine`
-
 ## Enabled 👤 ✅
 
 Enables this HUD element on your client.
