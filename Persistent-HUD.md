@@ -12,14 +12,14 @@ Refer to [Token HUD](https://github.com/reonZ/pf2e-hud/wiki/Token-HUD) for the h
 
 ![](./images/persistent-hud/extra-menus.webp)
 
+> [!NOTE]
+> you can drop foundry items (i.e. condition, effect, equipment) on the portrait avatar to behave the same way it would on a token or actor sheet.
+
 # Portrait Customization
 
 ![](./images/persistent-hud/portrait-editor.webp)
 
 If you click on the HUD portrait, a menu window will open allowing you to customize the displayed image for this actor, you can change the used image and zoom/move it around to get a more satisfying result to show.
-
-> [!NOTE]
-> you can drop foundry items (i.e. condition, effect, equipment) on the portrait avatar to behave the same way it would on a token or actor sheet.
 
 > [!NOTE]
 > this is a global change for the actor, all users who have access to it (owners) will share the same customization.
