@@ -16,6 +16,9 @@ The GM can also make the data unreadable from players by clicking on the encrypt
 
 Enables this HUD element on your client.
 
+> [!NOTE]
+> This is overriden when the `Player Access` system worldclock setting is disabled.
+
 ## Short Date & Time 👤
 
 When enabled, a single line with a shortened version of the date & time will be displayed.
