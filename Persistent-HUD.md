@@ -12,7 +12,7 @@ Refer to [Token HUD](https://github.com/reonZ/pf2e-hud/wiki/Token-HUD) for the h
 
 ![](./images/persistent-hud/extra-menus.webp)
 
-> [!NOTE]
+> [!TIP]
 > you can drop foundry items (i.e. condition, effect, equipment) on the portrait avatar to behave the same way it would on a token or actor sheet.
 
 # Portrait Customization

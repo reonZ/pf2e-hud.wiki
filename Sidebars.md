@@ -13,7 +13,7 @@ The sidebars dynamically scale with the font size.
 
 When a sidebar's height is bigger than its max-height, it will be split into up to x columns.
 
-> [!NOTE]
+> [!CAUTION]
 > Firefox has a weird quirk of forcing horizontal scrolling when using this feature.
 
 ## Max Height 👤 (100)

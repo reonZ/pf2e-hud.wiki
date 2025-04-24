@@ -7,6 +7,9 @@ This module adds a suit of HUD elements for the Pathfinder 2e system on foundry 
 
 ![](./images/home.webp)
 
+> [!WARNING]
+> I will not add any support for third party module, don't even ask.
+
 # Settings
 
 ## Health Status Entries 🌎
@@ -24,7 +27,7 @@ Default: `Dead, At Death's Door, Not Feeling Good, Seen Better Days, Barely Hurt
 
 Consider actors in the `Party` alliance to be observed by players for the sake of extending the tooltip or showing health details in the combat tracker.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Not to be confused with the `Party` actor.
 
 ## Use Modifiers 👤

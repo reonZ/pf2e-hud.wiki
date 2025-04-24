@@ -12,7 +12,7 @@ When holding the `Toggle Combat Tracker` keybind (`Ctrl` by default), the tracke
 
 Mousing over the combat budget icon will give a complete summary of the budget/threat/award for the encounter.
 
-> [!NOTE]
+> [!TIP]
 > You can `[Right Click]` on the big initiative die to open the variants window and select which statistic to use when rolling.
 
 # Delay Turn

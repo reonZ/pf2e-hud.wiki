@@ -4,7 +4,7 @@ This HUD will display the current date & time of your world, the GM can also mod
 
 The GM can also make the data unreadable from players by clicking on the encrypt button.
 
-> [!NOTE]
+> [!TIP]
 > You can click on the time text to toggle between a shortened version of the HUD and the regular one.
 
 > [!NOTE]
@@ -16,7 +16,7 @@ The GM can also make the data unreadable from players by clicking on the encrypt
 
 Enables this HUD element on your client.
 
-> [!NOTE]
+> [!IMPORTANT]
 > This is overriden when the `Player Access` system worldclock setting is disabled.
 
 ## Short Date & Time 👤
