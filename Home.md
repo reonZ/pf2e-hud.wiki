@@ -8,7 +8,7 @@ This module adds a suit of HUD elements for the Pathfinder 2e system on foundry 
 ![](./images/home.webp)
 
 > [!WARNING]
-> I will not add any support for third party module, don't even ask.
+> I will not add any support for third party modules, don't bother asking.
 
 # Settings
 
