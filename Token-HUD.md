@@ -9,15 +9,13 @@ When left clicking on an owned token, the token HUD will show up, it is filled w
 
 The different fields/icons in the HUD can be interacted with to update the actor data, use actions or roll checks. They all have tooltips labeling their use.
 
-For more details about the [Sidebars](https://github.com/reonZ/pf2e-hud/wiki/Sidebars).
-
 ![](./images/token-hud/speed.webp)
 
 If an actor has multiple speeds, clicking on the speed icon will cycle to the next available speed and remember your choice.
 
 # Important
 
-if the `On Token Selection` option for the `Persistent HUD` `Auto-Set Actor` setting is chosen, this HUD is automatically disabled.
+if the `On Token Selection` option for the `Persistent HUD` `Selection Mode` setting is chosen, this HUD is automatically disabled.
 
 # Settings
 
@@ -28,37 +26,3 @@ Enables this HUD element on your client.
 ## Display Mode 👤 (Exploded)
 
 Select the mode of display of the token HUD between the exploded or grouped layout.
-
-## Scale With Token 👤
-
-Should the HUD have its dimensions scaled with the token it is attached to instead of having fixed dimensions.
-
-> [!NOTE]
-> Sidebars opened from this HUD won't scale with the token.
-
-## Font Size 👤 (14)
-
-The HUD element dynamically scales with the font size.
-
-> [!NOTE]
-> The module was designed to use a font size of 14.
-
-## Full Close on Click 👤
-
-When enabled, clicking anywhere on the board will close thr HUD entirely. When disabled, it will take you out of any input field or close the sidebar first.
-
-## Close on Send-to-Chat 👤 (Disabled)
-
-Should the HUD/sidebar be closed when sending an item to chat.
-
-## Close on Spell Cast 👤 (Disabled)
-
-Should the HUD/sidebar be closed when casting a spell.
-
-## Close on Skill Roll 👤 (Disabled)
-
-Should the HUD/sidebar be closed when rolling a skill.
-
-## Alliance Button 👤
-
-Show the alliance/disposition button on the HUD.

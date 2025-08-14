@@ -25,16 +25,16 @@ The GM can click on the initiative die icon of a combatant to intitiate a `delay
 
 The tracker will only show up for players if the combat has actually started (on top of needing a combatant participating).
 
+## Party Alliance as Observed 🌎
+
+Consider actors in the `Party` alliance to be observed by players for the sake of extending the tooltip or showing health details in the combat tracker.
+
+> [!IMPORTANT]
+> Not to be confused with the `Party` actor.
+
 ## Enabled 👤 ✅
 
 Enables this HUD element on your client.
-
-## Font Size 👤 (14)
-
-The HUD element dynamically scales with the font size.
-
-> [!NOTE]
-> The module was designed to use a font size of 14.
 
 ## Texture Scaling 👤 ✅
 

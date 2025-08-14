@@ -8,7 +8,7 @@ The GM can also make the data unreadable from players by clicking on the encrypt
 > You can click on the time text to toggle between a shortened version of the HUD and the regular one.
 
 > [!NOTE]
-> The slider to modify the time faster and the button to encrypt only show up in the regular (expanded) version of the HUD.
+> The slider to modify the time faster only shows up in the regular (expanded) version of the HUD.
 
 # Settings
 
@@ -18,7 +18,3 @@ Enables this HUD element on your client.
 
 > [!IMPORTANT]
 > This is overriden when the `Player Access` system worldclock setting is disabled.
-
-## Short Date & Time 👤
-
-When enabled, a single line with a shortened version of the date & time will be displayed.
