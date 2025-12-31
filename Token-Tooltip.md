@@ -10,6 +10,9 @@ The distance is accompanied by a small icon indicating which other token is curr
 
 Will display the distance between the hovered token and one that is inferred automatically.
 
+> [!NOTE]
+> The module will instead use the scene units if it is anything other than the default value.
+
 ## Display Health Status 👤 ✅
 
 Should health state be displayed on the tooltip if enabled in you world.
