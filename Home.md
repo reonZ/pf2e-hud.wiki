@@ -11,6 +11,12 @@ This module adds a suit of HUD elements for the Pathfinder 2e system on foundry 
 > [!WARNING]
 > I will not add any support for third party modules, don't bother asking.
 
+# Hidding HUD elements
+
+![](./images/hidden.webp)
+
+You can hide some HUD elements for everybody on a per-scene basis using the settings added by the module found in the `Scene Configs` menu, at the bottom of the `Pathfinder` tab.
+
 # Settings
 
 ## Health Status 🌎
